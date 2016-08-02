@@ -52,4 +52,4 @@ public class ExamplePlugin extends JavaPlugin implements Provider<PluginYamlServ
 
 }
 ```
-The Annotations `@Dependencies`, `@LoadBeforePlugins` and `@SoftDependencies` are optional. The only required arguments in the `@Plugin` Annotation is `name` and `version`.
+The Annotations `@Dependencies`, `@LoadBeforePlugins` and `@SoftDependencies` are optional. The only required arguments in the `@Plugin` Annotation are `name` and `version`.
